@@ -1,0 +1,12 @@
+{
+  "name": "vera-luxury-fashion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VERA Luxury Fashion storefront with Razorpay checkout",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
